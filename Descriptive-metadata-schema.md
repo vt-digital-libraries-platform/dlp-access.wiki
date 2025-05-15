@@ -71,6 +71,8 @@ Available fields:
 
 ---
 
+# Usage notes
+
 An item is a single object but it can have multiple images (like book pages)
 A collection can contain item(s) and/or other collection(s) 
 
