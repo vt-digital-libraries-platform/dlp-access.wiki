@@ -78,7 +78,23 @@ A collection can contain item(s) and/or other collection(s)
 
 ---
 
+Metadata must be in ".csv" format.
+
+Accordingly, any values that contain commas should be wrapped in double quotes. As in:
+"This value, has an unnecessary comma"
+
+Filename for Collection metadata should end in "_collection_metadata.csv"
+Filename for Item metadata should end in "_archive_metadata.csv"
+
+It's helpful to prefix these filenames with something like the date and collection identifier but that isn't required.
+
+---
+
 identifier field must be unique
+
+---
+
+For fields that hold multiple values, values should be separated using "double-pipes" `||` as delimiters
 
 ---
 
